@@ -11,7 +11,7 @@ A Spotify **now-playing card** you can put on any screen, with an obsessive amou
 ## Quick start
 
 ```bash
-git clone https://github.com/<you>/needledrop.git
+git clone https://github.com/affireyy/needledrop.git
 cd needledrop
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
