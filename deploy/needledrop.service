@@ -1,0 +1,19 @@
+[Unit]
+Description=Needledrop (Spotify now-playing card)
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=simple
+User=__USER__
+WorkingDirectory=__APP_DIR__
+# Uses the project's virtual environment (.venv). Settings are read from __APP_DIR__/.env
+ExecStart=__APP_DIR__/.venv/bin/python -u run.py
+Restart=on-failure
+RestartSec=5
+Environment=PYTHONUNBUFFERED=1
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target
