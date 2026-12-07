@@ -1,4 +1,8 @@
-# Needledrop
+<p align="center">
+  <img src="static/needledrop-mark.svg" width="96" height="96" alt="Needledrop logo">
+</p>
+
+<h1 align="center">Needledrop</h1>
 
 A Spotify **now-playing card** you can put on any screen, with an obsessive amount of customization.
 
@@ -149,7 +153,7 @@ needledrop/
 ├── card.py                 # card Flask app (port 5000)
 ├── dashboard.py            # dashboard Flask app (port 5001)
 ├── templates/              # card.html, dashboard.html
-├── static/                 # card.js/css, dashboard.js/css
+├── static/                 # card.js/css, dashboard.js/css, needledrop-mark.svg (logo)
 ├── deploy/needledrop.service   # systemd unit
 ├── requirements.txt
 └── .env.example

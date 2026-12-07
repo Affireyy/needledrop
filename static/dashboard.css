@@ -18,7 +18,7 @@ h2 { margin: 0 0 12px; font-size: 15px; font-weight: 650; }
   padding: 12px 24px; background: rgba(14, 19, 27, .92); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line);
 }
 .brand { display: flex; align-items: center; gap: 10px; font-size: 18px; font-weight: 700; letter-spacing: -.01em; }
-.brand svg { color: var(--accent); }
+.brand img { display: block; border-radius: 8px; }
 .top-right { display: flex; align-items: center; gap: 16px; }
 .save-state { color: var(--mute); font-size: 12px; min-width: 70px; text-align: right; }
 .save-state.ok { color: var(--ok); } .save-state.err { color: var(--bad); }
